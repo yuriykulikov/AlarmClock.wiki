@@ -1,11 +1,5 @@
 # Welcome to the AlarmClock wiki!
 
-## We have migrated to AndroidStudio!
+Everything you need to know is here:
 
-Checkout this project and its submodules:
-
-https://github.com/yuriykulikov/AlarmClockAndroidStudio
-
-##Issues have moved to YouTrack 
-
-http://geektracker.myjetbrains.com/youtrack/issues/ALARMCLOCK
+https://github.com/yuriykulikov/AlarmClock
